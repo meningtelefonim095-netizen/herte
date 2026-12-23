@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "id": "olovuz",
+  "version": "1.1.0",
+  "name": "OlovUz Client",
+  "environment": "client",
+  "entrypoints": { "client": ["uz.olov.OlovClient"] },
+  "mixins": ["olovuz.mixins.json"],
+  "depends": { "minecraft": "1.21.4", "fabricloader": ">=0.16.0", "fabric-api": "*" }
+}
